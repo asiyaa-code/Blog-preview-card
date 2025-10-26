@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'figtree', sans-serif;
+
+}
+
+body {
+    background-color: #F4D04E;
+
+}
+
+.main-container {
+    width: 384px;
+    height:565px;
+    background-color: #fff;
+    border-radius: 20px;
+    border: 1px solid black;
+    box-shadow: 8px 8px 0px 0px black;
+    padding: 1.2rem;
+    margin: 3rem auto;
+ 
+}
+
+.blog-container img{
+       display: flex;
+    align-items: center;
+    justify-content: center ;
+    border-radius: 10px;
+}
+
+.blog-category{
+    margin-top: 1.2rem;
+    margin-left: 5px;
+    background-color: #F4D04E;
+    padding: 4px 12px;
+    border-radius: 4px;
+    width: 90px;
+}
+
+.published-date{
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: .7rem;
+    margin-bottom: 1rem;
+}
+
+.blog-title {
+       font-size: 24px;
+    font-weight: 800;
+    margin-top: .7rem;
+    margin-bottom: 1rem;
+}
+
+.preview-text {
+    color: #7f7f7f;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.user-data{
+    display: flex;
+    align-items: center;
+}
+
+.user-data p {
+    margin-left: 1rem;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+/*
+
+Media Queries
+
+*/
+
+*body {
+    height: 100vh;
+}
+
+@media screen and (max-width:500px) {
+    .main-container {
+    width: 90%;
+    margin: 2rem auto;
+}
+
+.image img {
+    width: 100%;
+}
+
+}
